@@ -25,6 +25,8 @@ The class will accept any file extension that is text-based (not binary).
 
     // Gets the key from the key/value pair at index 0:
     Console.WriteLine(file[0].Key); // Output: key1
+
+    // Outputs all the file's keys:
     foreach (var key in file.Keys) 
     {
         Console.WriteLine(key);
