@@ -9,6 +9,12 @@
     // Adds a string key/value pair:
     file.Add("key1", "value1");
 
+    // Changes the value from the key/value pair added above:
+    file.EditValue("key1", "newValueText");
+
+    // Changes the key from the key/value pair added above:
+    file.EditKey("key1", "newKeyText");
+
     // Adds an object key/value pair:
     file.Add(123, true);
 
