@@ -10,7 +10,7 @@
     file.Add("key1", "value1");
 
     // Changes the value from the key/value pair added above:
-    file.EditValue("key1", "newValueText");
+    file.EditValue("key1", "newValueText", Mode.Replace);
 
     // Changes the key from the key/value pair added above:
     file.EditKey("key1", "newKeyText");
@@ -36,6 +36,12 @@ The class will accept any file extension that is text-based (not binary).
     foreach (var key in file.Keys) 
     {
         Console.WriteLine(key);
+    }
+
+    // Outputs all the file's values:
+    foreach (var val in file.Values) 
+    {
+        Console.WriteLine(val.Text);
     }
 
     // An overload of Save() that closes the file after saving when 'true' is given:
